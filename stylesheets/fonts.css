@@ -1,0 +1,17 @@
+@font-face {
+    src: url("../fonts/Inter/Inter-SemiBold.otf") format("opentype"); 
+    font-family: "InterSemiBold";
+} 
+@font-face {
+    src: url("../fonts/Inter/Inter-Medium.otf") format("opentype"); 
+    font-family: "InterMedium";
+} 
+@font-face {
+    src: url("../fonts/Inter/Inter-Light.otf") format("opentype"); 
+    font-family: "InterLight";
+}
+@font-face {
+    src: url("../fonts/Inter/inter-Regular.ttf") format("truetype"); 
+    font-family: "InterRegular";
+}
+

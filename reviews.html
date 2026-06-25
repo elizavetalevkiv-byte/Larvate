@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="javascripts/review.js"></script>
+    <title>LARVATE</title>
+</head>
+<body>
+    <header class="menu-bar">
+        <div class="menu-nav">
+            <div class="menu-title">
+                <a href="index.html">
+                    <img src="img/header-dark.svg">
+                </a>
+            </div>
+            <div class="menu-link">
+                <a href="about.html">О шоу</a>
+                <a href="media.html">Медиа</a>
+                <a href="events.html">Ближайшие события</a>
+                <a class="active" href="reviews.html">Отзывы</a>
+                <a href="merch.html">Мерч</a>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <p class="review-label">Ежегодно наше мероприятие посещают более 100 человек <br class="desktop">
+        и получают незабываемые эмоции удивления и восхищения.<br class="desktop">
+         Побывав у нас начинаешь смотреть на самые обычные вещи <br class="desktop">
+         совершенно иначе. Добро пожаловать на шоу иллюзионистов!</p>
+    </div>
+    <div class="frame">
+        <div class="reviews-wrapper">
+            <button class="reviews-arrow" id="arrowLeft">
+                <img src="img/arrowleft.svg">
+            </button>
+            <div class="reviews-list" id="reviewsList">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-user">
+                            <img src="img/anastasia.png" class="review-avatar">
+                            <div class="review-user-info">
+                                <span class="review-name">Анастасия</span>
+                                <span class="review-city">г. Казань</span>
+                            </div>
+                        </div>
+                        <span class="review-date">6 февраля 2025, 19:23</span>
+                    </div>
+                    <p class="review-text">
+                        Видели много подобных выступлений, но здесь — совсем другой уровень. Чувствуется опыт, вкус и внимание к деталям.
+                    </p>
+                    <div class="review-stars">
+                        <img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg">
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-user">
+                            <img src="img/oksana.png" class="review-avatar">
+                            <div class="review-user-info">
+                                <span class="review-name">Оксана</span>
+                                <span class="review-city">г. Самара</span>
+                            </div>
+                        </div>
+                        <span class="review-date">6 января 2026, 15:43</span>
+                    </div>
+                    <p class="review-text">
+                        Это было не просто шоу, а настоящее впечатление. До сих пор не понимаем, как это возможно — но эмоции невероятные. Спасибо за этот вечер
+                    </p>
+                    <div class="review-stars">
+                        <img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg">
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-user">
+                            <img src="img/artem.png" class="review-avatar">
+                            <div class="review-user-info">
+                                <span class="review-name">Артем</span>
+                                <span class="review-city">г. Москва</span>
+                            </div>
+                        </div>
+                        <span class="review-date">9 августа 2026, 14:17</span>
+                    </div>
+                    <p class="review-text">
+                        Очень тонкая, стильная работа. Без лишнего шума, но с сильным эффектом. Гости ещё долго обсуждали после мероприятия.
+                    </p>
+                    <div class="review-stars">
+                        <img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-empty.svg">
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-user">
+                            <img src="img/polina.png" class="review-avatar">
+                            <div class="review-user-info">
+                                <span class="review-name">Полина</span>
+                                <span class="review-city">г. Москва</span>
+                            </div>
+                        </div>
+                        <span class="review-date">6 февраля 2025, 19:23</span>
+                    </div>
+                    <p class="review-text">
+                        Идеально вписалось в наше мероприятие. Лёгкость, вовлечение гостей и ощущение настоящей магии — именно то, что мы хотели.
+                    </p>
+                    <div class="review-stars">
+                        <img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg"><img src="img/star-full.svg">
+                    </div>
+                </div>
+            </div>
+            <button class="reviews-arrow" id="arrowRight">
+                <img src="img/arrowright.svg">
+            </button>
+        </div>
+    </div>
+    <div class="container-rev">
+        <p class="container-title">Оставьте свой отзыв</p>
+        <div class="review-form-card">
+            <div class="review-form-header">
+                <div class="review-user">
+                    <img src="img/avatar.png" class="review-form-avatar">
+                    <div class="review-user-info">
+                        <span class="review-form-name">Вы</span>
+                        <span class="review-form-city">г. Москва</span>
+                    </div>
+                </div>
+                <div class="review-form-stars desktop">
+                    <img src="img/star_empty.svg" class="star" data-value="1">
+                    <img src="img/star_empty.svg" class="star" data-value="2">
+                    <img src="img/star_empty.svg" class="star" data-value="3">
+                    <img src="img/star_empty.svg" class="star" data-value="4">
+                    <img src="img/star_empty.svg" class="star" data-value="5">
+                </div>
+            </div>
+            <textarea class="review-form-textarea" placeholder="Введите текст"></textarea>
+            <div class="review-form-stars phone">
+                <img src="img/star_empty.svg" class="star" data-value="1">
+                <img src="img/star_empty.svg" class="star" data-value="2">
+                <img src="img/star_empty.svg" class="star" data-value="3">
+                <img src="img/star_empty.svg" class="star" data-value="4">
+                <img src="img/star_empty.svg" class="star" data-value="5">
+            </div>
+        </div>
+        <div class="button">
+            <a href="404.html">ОТПРАВИТЬ</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="container-title"><h2>Как прошли наши предыдущие <br class="desktop"> события</h2></div>
+        <div class="events-list">
+            <div class="event-card">
+                <img class="event-card_img" src="img/lastevent1.png">
+                <img class="event-card_img phone" src="img/lastevent3.png">
+                <div class="event-info">
+                    <p class="event-title">DIGITAL SHADE</p>
+                    <p class="event-text">Незабываемое шоу прошло 12.06.2026</p>
+                </div>
+            </div>
+            <div class="event-card">
+                <img class="event-card_img" src="img/lastevent2.png">
+                <div class="event-info">
+                    <p class="event-title">HIDDEN TRUTH</p>
+                    <p class="event-text">Шоу оптической иллюзии прошло 10.04.2026</p>
+                </div>
+            </div>
+        </div>
+        <div class="button big">
+            <a href="media.html">ПОСМОТРЕТЬ МЕДИА</a>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer_top">
+            <nav class="footer_nav">
+            <a href="about.html">О шоу</a>
+            <a href="media.html">Медиа</a>
+            <a href="reviews.html">Отзывы</a>
+            </nav>
+            <div class="footer_socials">
+            <p class="footer_socials-title">Мы в соцсетях</p>
+                <div class="footer_icons">
+                    <img src="img/tg.png">
+                    <img src="img/tt.png">
+                    <img src="img/vk.png">
+                </div>
+            </div>
+            <div class="footer_logo">
+                <img src="img/logo.svg">
+            </div>
+        </div>
+
+        <div class="footer_bottom">
+            <div class="footer_bottom-center">
+                <a><span class="year">2025—2026</span> Шоу иллюзионистов</a>
+                <a>levkiv08@mail.ru &nbsp; адреса и телефоны</a>
+            </div>
+            <div class="footer_phone">
+            8 925 922-61-15
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

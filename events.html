@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="javascripts/popup.js"></script>
+    <title>LARVATE</title>
+</head>
+<body>
+    <header class="menu-bar">
+        <div class="menu-nav">
+            <div class="menu-title">
+                <a href="index.html">
+                    <img src="img/header-dark.svg">
+                </a>
+            </div>
+            <div class="menu-link">
+                <a href="about.html">О шоу</a>
+                <a href="media.html">Медиа</a>
+                <a class="active" href="events.html">Ближайшие события</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="merch.html">Мерч</a>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="container-title event"><h2>События этого месяца</h2></div>
+        <p class="events-text">Здесь ты почувствуешь, как логика <br> сдаётся без боя</p>
+        <div class="events-container">
+            <img src="img/event_2.svg">
+            <img src="img/event_1.svg">
+            <img src="img/event_3.svg">
+        </div>
+            <div class="button">
+                <a id="popup-open">КУПИТЬ БИЛЕТ</a>
+            </div>
+        <div class="container-title event"><h2>Рекомендации <br class="tablet"> для вас</h2></div>
+        <div class="rec-container">
+            <img src="img/event_3.svg" class="phone">
+            <div class="rec-row">
+                <img src="img/rec1.png">
+                <img src="img/rec3.png">
+            </div>
+            <div class="rec-row">
+                <img src="img/rec2.png">
+                <img src="img/rec4.png">
+            </div>
+        </div>
+        <div class="container-title event"><h2>Города</h2></div>
+        <div class="city-container">
+            <div class="city-card">
+                <img src="img/moscow.png">
+                <div class="city-info">
+                    <div class="city-name">Москва</div>
+                    <p class="city-desc">Масштабные и эффектные шоу для частных и корпоративных событий. Яркие иллюзии, сценические постановки и сильный вау-эффект.</p>
+                </div>
+            </div>
+            <div class="city-card">
+                <img src="img/kazan.png">
+                <div class="city-info">
+                    <div class="city-name">Казань</div>
+                    <p class="city-desc">Атмосферные и изящные шоу с вовлечением гостей. Живая магия, близкие эмоции и особое внимание к деталям.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer_top">
+            <nav class="footer_nav">
+            <a href="about.html">О шоу</a>
+            <a href="media.html">Медиа</a>
+            <a href="reviews.html">Отзывы</a>
+            </nav>
+            <div class="footer_socials">
+            <p class="footer_socials-title">Мы в соцсетях</p>
+                <div class="footer_icons">
+                    <img src="img/tg.png">
+                    <img src="img/tt.png">
+                    <img src="img/vk.png">
+                </div>
+            </div>
+            <div class="footer_logo">
+                <a href="index.html"><img src="img/logo.svg"></a>
+            </div>
+        </div>
+
+        <div class="footer_bottom">
+            <div class="footer_bottom-center">
+                <a><span class="year">2025—2026</span> Шоу иллюзионистов</a>
+                <a>levkiv08@mail.ru &nbsp; адреса и телефоны</a>
+            </div>
+            <div class="footer_phone">
+            8 925 922-61-15
+            </div>
+        </div>
+    </footer>
+
+    <div class="popup-window" id="popup-window">
+        <div class="popup">
+            <div class="popup-content">
+                <p class="popup-title">Купить билет</p>
+                <input class="popup-input input-full" type="email" placeholder="Введите email">
+                <input class="popup-input input-full" type="text" placeholder="Введите номер карты">
+                <div class="popup-row">
+                    <div class="popup-field">
+                        <label class="popup-label">Срок действия</label>
+                        <input class="popup-input input-small" type="text">
+                    </div>
+                    <div class="popup-field">
+                        <label class="popup-label">CVV</label>
+                        <input class="popup-input input-small" type="password" maxlength="3">
+                    </div>
+                </div>
+                <div class="popup_footer">
+                    <div class="popup-button popup-close">
+                        <p>ОТПРАВИТЬ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

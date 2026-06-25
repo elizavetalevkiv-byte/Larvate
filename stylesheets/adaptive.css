@@ -1,0 +1,1295 @@
+@media screen and (min-width: 415px) and (max-width: 768px)  {
+    .container, .frame{
+        padding: 0 3%;
+    }
+    .menu-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 3vw;
+        padding: 1vw 3vw 2vw;
+    }
+    .menu-title img{
+        width: 20vw;
+    }
+    .menu-title {
+        margin: 2% 0
+    }
+    .menu-title a {
+        font-size: 5.2vw;
+    }
+    .menu-link a {
+        font-size: 2.35vw;
+    }
+    .menu-link{
+        gap: 9.5vw;
+    }
+    .buy-tickets {
+        margin-bottom: 3vw;
+    }
+    .container-title{
+        font-size: 5.1vw;
+        padding: 15% 0 5%;
+    }
+    .answer-text{
+        font-size: 1.5vw;
+        width: 50%;
+        padding: 0;
+    }
+    .question{
+        width: 75%;
+    }
+    .question-container{
+        display: flex;
+        flex-direction: column;
+        padding: 8% 3% 18%;
+    }
+    .question-img{
+        width: 89.5%;
+        height: 30vw;
+        padding: 4vw 5vw
+    }
+    .question-img p {
+        font-size: 4vw;
+    }
+    .button a{
+        border: 0.1vw solid #fff;
+        padding: 1.9vw 0.5vw;
+        font-size: 2.2vw;
+        width: 25vw;
+    }
+    .question-img .button a{
+        width: 34vw;
+        font-size: 3vw;
+        padding: 2.6vw 0.5vw;
+    }
+    .posters-container{
+        padding: 0 3%;
+        margin-bottom: 0%;
+    }
+    .posters{
+        gap: 4vw;
+        margin-bottom: 3%;
+    }
+    .posters img{
+        width: 45vw;
+    }
+    .tablet{
+        display: inline-block;
+    }
+    .slider{
+        margin: 0;
+    }
+    .slide-img{
+        height: 135%;
+    }
+    .arrow-right, .arrow-left{
+        opacity: 0;
+    }
+    .slider-pages {
+        bottom: -12vw;
+        font-size: 4.5vw;
+        letter-spacing: -0.4vw;
+    }
+    .slide-text{
+        top: 60%;
+        width: 50vw;
+    }
+    .slide-text h2 {
+        font-size: 4vw;
+        margin-bottom: 1.5vw;
+    }
+    .slide-text p {
+        font-size: 2vw;
+        line-height: 1.4;
+        opacity: 0.9;
+    }
+    .map{
+        height: 38vw;
+    }
+    .map-title{
+        font-size: 2.4vw;
+    }
+    .adress p, .mode p{
+        font-size: 1.5vw;
+    }
+    .merch-container .itemcard:nth-child(3) {
+        display: none;
+    }
+    .merch-container{
+        gap: 3vw;
+        margin: 2% 0 10%;
+    }
+    .itemcard{
+        width: 100%;
+    }
+    .merch-container > div:nth-child(1) .card-info { 
+        padding-bottom: 5.5vw;
+    }
+    .card-image{
+        width: 100%;
+    }
+    .merch-container .card-image{
+        height: 57vw;
+    }
+    .card-info{
+        font-size: 1.8vw;
+        padding: 3vw 0;
+    }
+    .card-price{
+        font-size: 1.8vw;
+    }
+
+    .show-text{
+        font-size: 2.2vw;
+        line-height: 1.2; 
+        padding-top: 0;
+        text-wrap: wrap;
+    }
+
+    .about-container{
+        display: flex;
+        flex-direction: column;
+        margin: 5% 13%;
+        gap: 12vw;
+    }
+    .card-text{
+        gap: 7vw;
+    }
+    .card{
+        width: 100%;
+        height: 50vw;
+    }
+    .card-title{
+        font-size: 3.3vw;
+    }
+    .card-items p, .card-description p{
+        font-size: 2.9vw;
+    }
+    .achievements-description{
+        padding: 0;
+    }
+    .achievement-text{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6.5vw;
+        width: 65%;
+        font-size: 2.2vw;
+        padding: 5%;
+        line-height: 1.3;
+    }
+    .achievement-box{
+        margin-bottom: 0;
+        height: 43vw;
+        background-position: 68% 100%;
+        background-size: 140%;
+        background-color: #000;
+    }
+    .achievement-text .button a{
+        width: 35vw;
+        font-size: 3vw;
+        padding: 2.1vw 0.5vw;
+        margin-top: 0;
+    }
+    .team-container{
+        justify-content: center;
+        gap: 6vw;
+        padding: 4% 0 0;
+    }
+    .team-member:last-child {
+        display: none;
+    }
+    .team-member{
+        width: 100%;
+    }
+
+    .badge {
+        bottom: 0.2vw;
+        left: 0;
+        padding: 4.3vw;
+        font-size: 2.1vw;
+    }
+
+    .media-text{
+        font-size: 2.2vw;
+        padding: 0 0 5%;
+    }
+
+    .media-description{
+        font-size: 2.2vw;
+        padding: 5% 0;
+    }
+
+    .media-img img {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .media-images {
+        width: 100%;
+        gap: 2vw;
+        padding: 5% 0 10%;
+    }
+    .media-img-1{
+        order: 1;
+    }
+    .media-img-2{
+        order: 3;
+    }
+    .media-img-3{
+        order: 2;
+    }
+    .media-img-4{
+        order: 4;
+    }
+    .media-images img{
+        border-radius: 0;
+    }
+
+    .phone{
+        display: none;
+    }
+
+    .events-text{
+        display: none;
+    }
+
+    .events-container img:nth-child(2) {
+        display: none;
+    }
+
+    .events-container img{
+        width: 45vw;
+    }
+    .rec-container{
+        flex-direction: column;
+        margin: 0 12%;
+    }
+    .rec-container, .rec-row{
+        gap: 8vw;
+    }
+    .rec-row img{
+        width: 100%;
+    }
+    .city-info{
+        padding: 1.5vw;
+    }
+    .city-card{
+        width: 100%;
+    }
+    .city-name{
+        font-size: 4vw;
+    }
+    .city-desc{
+        font-size: 1.5vw;
+    }
+    .city-info{
+        height: 11vw;
+    }
+
+    .review-card, .review-form-card{
+        border-radius: 1.4vw;
+    }
+    .reviews-arrow{
+        display: none;
+    }
+    .review-label{
+        font-size: 2vw;
+        padding: 15% 0 10%;
+    }
+    .review-card{
+        width: 45.5vw;
+        height: 24vw;
+    }
+    .reviews-list{
+        width: 100%;
+        gap: 3vw;
+    }
+    .reviews-list .review-card:nth-last-child(1) {
+        display: none;
+    }
+    .reviews-list .review-card:nth-last-child(4) {
+        display: none;
+    }
+    .review-text, .review-name, .review-city, .review-date{
+        font-size: 1.2vw;
+    }
+    .review-avatar{
+        width: 5.5vw;
+    }
+    .container-rev .container-title{
+        display: flex;
+        justify-content: left;
+        align-items: flex-start;
+        width: 100%;
+    }
+    .container-rev{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 10% 3% 0%;
+    }
+    .review-form-card{
+        width: 70vw;
+        margin: 0 0 4%;
+        gap: 1.5vw;
+    }
+    .review-form-avatar{
+        width: 5.5vw;
+    }
+    .review-form-name, .review-form-city{
+        font-size: 1.35vw;
+    }
+    .review-form-stars img{
+        width: 6.7vw;
+    }
+
+    .review-form-textarea {
+        height: 20vw;
+        font-size: 1.4vw;
+        color: #fff;
+    }
+
+    .events-list {
+        flex-direction: column;
+        gap: 20vw;
+        padding: 10% 14% 5%;
+        margin: 0;
+    }
+
+    .event-card {
+        height: 80vw;
+        border-radius: 6vw;
+        flex: none;
+    }
+
+    .event-info {
+        border-radius: 6vw;
+        padding: 3vw 4vw;
+        gap: 2vw;
+    }
+
+    .event-title, .event-text {
+        font-size: 2.6vw;
+        line-height: 1.5;
+    }
+
+    .big a{
+        width: 34vw;
+        font-size: 3vw;
+        padding: 2.7vw 0.5vw;
+    }
+
+    .event-card:first-child {
+        order: 2;
+    }
+    .event-card:last-child {
+        order: 1;
+    }
+
+
+    .merch-list {
+        flex-direction: column;
+        gap: 14vw;
+        margin: 6% 12% 0;
+        height: auto;
+    }
+    .merch-card {
+        flex: none;
+        width: 100%;
+        height: 94vw;
+        position: relative;
+    }
+    .merch-info{
+        padding: 7vw 5vw;
+        gap: 6vw;
+    }
+    .merch-title{
+        font-size: 2.8vw;
+        line-height: 1.3;
+    }
+    .price-current{
+        font-size: 2.8vw;
+    }
+    .price-sale{
+        font-size: 2.8vw;
+        padding-left: 5%;
+    }
+
+    .merch-list > :last-child {
+        display: none;
+    }
+
+    
+    .accessories-container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 2vw;
+        margin: 5% 0 3%;
+    }
+    .item-3 {
+        display: none;
+    }
+
+    .item-1 {
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        height: 36vw;
+    }
+
+    .item-2 {
+        grid-column: 2;
+        grid-row: 1;
+        width: 100%;
+        height: 36vw;
+    }
+
+    .item-4 {
+        grid-column: 1 / 3;
+        grid-row: 2;
+        width: 100%;
+        height: 27vw;
+    }
+
+    .accessories-info {
+        bottom: 1vw;
+        left: 1vw;
+        font-size: 2vw;
+    }
+
+    .accessories-info span {
+        font-size: 2vw;
+    }
+    .merch-box{
+        flex-direction: column;
+        gap: 6vw;
+        margin: 0 0 10%;
+    }
+    .itemcard .card-info{
+        font-size: 2.35vw;
+    } 
+    .itemcard .card-price{
+        font-size: 2.35vw;
+    }
+    .price-sale{
+        padding-left: 2%;
+    }
+
+    .page404 p{
+        font-size: 32vw;
+        padding-bottom: 5%;
+    }
+    .text404{
+        color: #fff;
+        font-size: 4.5vw;
+        padding: 0 0 10%;
+    }
+    .footer {
+        margin-top: 15%;
+        padding: 2vw 4vw 0.5vw;
+    }
+
+   .footer_logo {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-start;
+    }
+    .footer_nav{
+        padding: 20% 20% 0;
+        gap: 2.5vw;
+    }
+    .footer_nav a {
+        font-size: 2vw;
+    }
+    .footer_socials{
+        margin: 13% 0
+    }
+    .footer_socials-title{
+        font-size: 2.6vw;
+    }
+    .footer_icons {
+        gap: 2.5vw;
+    }
+    .footer_logo img{
+        width: 14vw;
+    }
+    .footer_icons img {
+        width: 6.5vw;
+    }
+    .footer_phone{
+        font-size: 1.25vw;
+    }
+
+    .popup {
+        width: 80vw;
+        height: 60vw;
+    }
+    .popup-content{
+        gap: 2.5vw;
+        padding: 8% 0 0 20%;
+    }
+    .popup-title{
+        font-size: 4.6vw;
+    }
+    .popup-input {
+        font-size: 1.8vw;
+        padding: 0 2vw;
+        height: 6vw;
+    }
+    .input-full {
+        width: 75%;
+    }
+
+    .popup-row {
+        display: flex;
+        gap: 2vw;
+    }
+    .input-small{
+        width: 100%;
+    }
+    .popup-field {
+        width: 25%;
+        gap: 1vw;
+    }
+
+    .popup-label {
+        font-size: 1.8vw;
+    }
+    .popup-button p{
+        padding: 2vw 0;
+        font-size: 3vw;
+        width: 25vw;
+    }
+}
+@media screen and (max-width: 414px)  {
+    .menu-title img{
+        width: 35vw;
+    }
+    .container{
+        padding: 0 4%;
+    }
+    .menu-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 3vw;
+        padding: 3vw 4vw 2vw;
+    }
+    .menu-title {
+        margin: 7% 0
+    }
+    .menu-title a {
+        font-size: 9.5vw;
+    }
+    .menu-link a {
+        font-size: 3vw;
+    }
+    .menu-link{
+        gap: 5.5vw;
+    }
+    .buy-tickets{
+        margin-bottom: 4vw;
+    }
+    .container-title{
+        font-size: 5vw;
+        padding: 16% 0 3%;
+    }
+    .question{
+        width: 75%;
+    }
+    .question-container{
+        display: flex;
+        flex-direction: column;
+        padding: 10% 4% 18%;
+    }
+    .question-img{
+        background-image: url('../img/questionphone.svg');
+        width: 100%;
+        height: 59vw;
+        padding: 0;
+        border-radius: 8.5vw;
+        font-size: 4.5vw;
+        display: flex;
+        align-self: center;
+        align-items: center;
+        justify-content: center;
+        margin: 15% 0;
+    }
+    .question-img p{
+        padding: 0;
+    }
+    .answer-text{
+        padding: 2% 0;
+        font-size: 3vw;
+    }
+    
+    .button a, .white-button a{
+        padding: 3.8vw 0.5vw;
+        font-size: 5vw;
+        width: 57vw;
+    }
+    .posters-container{
+        padding: 6% 4%;
+    }
+    .posters{
+        flex-direction: column;
+        padding-bottom: 12%;
+        gap: 16vw;
+    }
+    .posters img:nth-child(1) {
+        order: 2;
+    }
+    .posters img:nth-child(2) {
+        order: 1;
+    }
+
+    .posters img{
+        width: 100%;
+    }
+    .slider-container{
+        padding-bottom: 12vw;
+    }
+    .slider{
+        width: 100%;
+        height: 150vw;
+        margin: 5% 0;
+    }
+    .arrow-left, .arrow-right{
+        display: none;
+    }
+    .slide-img{
+        object-position: 55% center;
+    }
+    .slide-text {
+        top: 50%;
+        left: 10%;
+        width: 83%;
+    }
+    .slide-text h2 {
+        font-size: 5vw;
+        margin-bottom: 10vw;
+    }
+    .slide-text p {
+        font-size: 4.6vw;
+        line-height: 1.4;
+        opacity: 0.9;
+    }
+    .slider-pages {
+        position: absolute;
+        bottom: -15vw;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 0;
+        font-size: 9vw;
+    }
+    .map-container {
+        height: auto;
+        display: flex;
+        height: 180vw;
+        flex-direction: column;
+        background-color: #f1f1f1;
+    }
+    .map {
+        height: 150vw;
+        width: 99.5%;
+        z-index: 1;
+    }
+    .map-about {
+        border-radius: 5.5vw;
+        height: auto;
+        margin-bottom: -10vw;
+        z-index: 2;
+        order: -1;
+        margin-top: 5%;
+    }
+    .map-title{
+        font-size: 4.5vw;
+        padding: 0 0 3vw;
+    }
+    .adress, .mode{
+        padding: 5vw;
+        gap: 1vw;
+    }
+    .adress p, .mode p{
+       font-size: 2.8vw;
+    }
+    .mode{
+        flex-direction: column;
+        background-color: #fff;
+        border-radius: 5.5vw;
+        margin-top: -10vw;
+        z-index: 2;
+    }
+
+    .merch-container{
+        flex-direction: column;
+        gap: 15vw;
+        margin: 10% 0 40%;
+    }
+    .frame{
+        padding: 0 4%;
+    }
+    .card-image{
+        width: 100%;
+    }
+    .merch-container .card-image{
+        height: 130vw;
+    }
+    .card-info{
+        font-size: 2.7vw;
+        padding: 5vw 0;
+    }
+    .merch-container .price-current{
+        font-size: 2.7vw;
+    }
+    .merch-container .price-sale{
+        font-size: 2.7vw;
+        padding-left: 3%;
+    }
+    
+    .itemcard:first-child {
+        order: 2;
+    }
+    .itemcard:last-child {
+        order: 1;
+    }
+
+    .show-text{
+        font-size: 3vw;
+    }
+    .about-container{
+        flex-direction: column;
+        gap: 25vw;
+    }
+    .card-1 {
+        width: 100%;
+        height: 110vw;
+    }
+
+    .card-2 {
+        width: 100%;
+        height: 110vw;
+    }
+    .card-content{
+        padding: 27% 10% 0;
+    }
+    .card-title{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 4.6vw;
+        padding-bottom: 15%;
+    }
+    .card-items, .card-description{
+        font-size: 4.6vw;
+    }
+    .card-text{
+        gap: 12vw;
+        font-size: 4.6vw;
+    }
+    .achievements-container{
+        flex-direction: column;
+        gap: 15vw;
+        padding: 30% 0;
+    }
+    .achievement {
+        gap: 1.5vw;
+    }
+    .achievement-number{
+        font-size: 31vw;
+    }
+    .achievement-label{
+        font-size: 8.3vw;
+    }
+    .achievement-box{
+        background-image: none;
+    }
+    .achievements-description{
+        padding: 0 4%;
+    }
+    .achievement-text{
+        color: #000;
+        font-size: 3vw;
+        padding: 0;
+        width: 80%;
+    }
+    .team-container{
+        flex-direction: column;
+        gap: 16vw;
+        padding: 5% 0 25%;
+    }
+    .team-member{
+        width: 100%;
+    }
+    .badge{
+        left: 0%;
+        bottom: 0.4%;
+        font-size: 4vw;
+        padding: 5vw 4.5vw;
+    }
+    .merch{
+        padding: 15% 0;
+    }
+    .merch-list {
+        flex-direction: column;
+        gap: 25vw;
+        height: auto;
+    }
+    .merch-card {
+        flex: none;
+        width: 100%;
+        height: 120vw;
+        position: relative;
+    }
+    .merch-info{
+        padding: 6vw 4vw;
+    }
+    .merch-title{
+        font-size: 4.3vw;
+        line-height: 1.3;
+    }
+    .price-current{
+        font-size: 4.3vw;
+    }
+    .price-sale{
+        font-size: 4.3vw;
+        padding-left: 5%;
+    }
+    .acc{
+        padding: 25% 0 15%;
+    }
+    .accessories-container {
+        grid-template-columns: 1fr;
+        gap: 25vw;
+        margin: 5% 0 15%;
+    }
+    .card img {
+        object-fit: cover;
+        object-position: center;
+        margin-top: -12vw;
+    }
+    .item-1 {
+        width: 100%;
+        height: 100vw;
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .item-2 {
+        width: 100%;
+        grid-column: 1;
+        grid-row: 1;
+        height: 100vw;
+    }
+
+    .item-3, .item-4 {
+        display: none;
+    }
+
+    .accessories-info {
+        display: flex;
+        flex-direction: column;
+        background-color: #8B8888;
+        margin: -1vw;
+        padding: 4vw 3vw;
+        width: 100%;
+        height: 16vw;
+        gap: 1vw;
+        font-size: 4.3vw;
+        color: #fff;
+    }
+    .black{
+        color: #fff;
+    }
+    .merch-box{
+        gap: 0;
+        margin: 0 0 35%;
+    }
+    .accessories-info span {
+        font-size: 4vw;
+    }
+    .merch-box .itemcard:nth-child(2) {
+        display: none;
+    }
+    .merch-box .itemcard .card-info{
+        font-size: 4.3vw;
+        background-color: #8B8888;
+        padding: 5vw 4vw 0;
+        color: #fff;
+    }
+    .merch-box .itemcard .card-price{
+        background-color: #8B8888;
+        padding: 4vw 4vw 6vw;
+        color: #fff;
+    }
+    .merch-box .itemcard .card-image img{
+        object-fit: cover;
+        object-position: center;
+        height: 80vw;
+    }
+    .grey{
+        color: #000;
+    }
+
+    .review-label{
+        font-size: 3vw;
+        line-height: 1.5; 
+        padding: 20% 0;
+        width: 74%;
+    }
+    .reviews-wrapper {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .reviews-list {
+        flex-direction: column;
+        width: 100%;
+        gap: 18vw;
+    }
+
+    .review-user{
+        gap: 2vw;
+    }
+    .review-user-info{
+        gap: 1vw;
+    }
+    .review-card {
+        width: 100%;
+        height: auto;
+        padding: 4vw;
+    }
+
+    .reviews-arrow {
+        display: none;
+    }
+    .review-name, .review-city, .review-date {
+        font-size: 3.5vw;
+    }
+    .review-avatar {
+        width: 14vw;
+    }
+    .review-date{
+        padding: 2.5vw;
+    }
+    .review-text {
+        width: 80%;
+        font-size: 3vw;
+        margin: 11vw 4vw;
+    }
+
+    .review-stars img {
+        width: 11vw;
+    }
+
+    .review-stars {
+        justify-content: flex-start;
+    }
+    .review-card:nth-child(4) {
+        display: none;
+    }
+
+    .review-card:nth-child(1) {
+        order: 3;
+    }
+    .review-card:nth-child(2) {
+        order: 2;
+    }
+    .review-card:nth-child(3) {
+        order: 1;
+    }
+    
+    .container-rev{
+        padding: 15% 4% 10%;
+    }
+    .review-form-card{
+        margin: 10% 0 15%;
+        padding: 4% 3%;
+    }
+
+   .review-form-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 0 2vw;
+        gap: 3vw;
+    }
+
+    .review-form-stars {
+        order: 1;
+        align-self: flex-start;
+        margin-top: 2vw;
+    }
+
+    .review-form-stars img {
+        width: 11vw;
+    }
+
+    .review-form-avatar {
+        width: 14vw;
+    }
+
+    .review-form-name, .review-form-city {
+        font-size: 3.5vw;
+    }
+
+    .review-form-textarea {
+        height: 67vw;
+        font-size: 3.5vw;
+        border-radius: 3vw;
+        padding: 3vw;
+        order: 0;
+    }
+   
+    .events-list {
+        flex-direction: column;
+        gap: 20vw;
+        padding: 10% 0 5%;
+    }
+
+    .event-card {
+        height: 140vw;
+        border-radius: 10vw;
+        flex: none;
+    }
+
+    .event-info {
+        border-radius: 10vw;
+        padding: 10vw 6vw;
+        gap: 2vw;
+    }
+
+    .event-title, .event-text {
+        font-size: 4vw;
+        line-height: 1.5;
+    }
+    .event-card:first-child {
+        order: 2;
+    }
+    .event-card:last-child {
+        order: 1;
+    }
+
+    .events-text{
+        display: none;
+    }
+
+    .events-container{
+        display: flex;
+        flex-direction: column;
+        gap: 16vw;
+        padding: 2% 0 15%;
+    }
+
+    .events-container img{
+        width: 100%;
+    }
+    .event{
+        padding: 25% 0 10%;
+    }
+
+    .events-container img:nth-child(1) {
+        order: 2;
+    }
+    .events-container img:nth-child(2) {
+        order: 1;
+    }
+    .events-container img:nth-child(3) {
+        display: none;
+    }
+
+    .rec-row{
+        display: none;
+    }
+
+    .rec-container img{
+        width: 100%;
+    }
+
+    .city-container{
+        flex-direction: column;
+        gap: 16vw;
+        padding: 7% 0 20%;
+    }
+
+    .city-card{
+        width: 100%;
+    }
+
+    .city-card:nth-child(1) {
+        order: 2;
+    }
+    .city-card:nth-child(2) {
+        order: 1;
+    }
+
+    .city-name{
+        font-size: 8.2vw;
+        padding-bottom: 2.5vw;
+    }
+    .city-desc{
+        font-size: 3vw;
+    }
+    .city-info{
+        padding: 3vw;
+        height: auto;
+    }
+
+    .media-text{
+        font-size: 3vw;
+        padding: 4% 0 18%;
+    }
+    .media-description{
+        display: none;
+    }
+    .media-img{
+        padding-bottom: 15%;
+    }
+    .media-img img{
+        width: 100%;
+        height: 140vw;
+        border-radius: 0;
+        object-fit: cover;
+        object-position: center;
+    }
+    .media-images {
+        width: 100%;
+        border-radius: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16vw;
+        padding: 5% 0;
+    }
+    .media-images img {
+        width: 100%;
+        height: 140vw;
+        border-radius: 0;
+        object-fit: cover;
+        object-position: center;
+    }
+    .media-img-1,
+    .media-img-4 {
+        display: none;
+    }
+    .media-img:nth-of-type(2) {
+        display: none;
+    }
+
+    .footer{
+        margin-top: 25vw;
+        padding: 8vw 7vw 2vw;
+    }
+    .footer_top {
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .footer_logo {
+        position: absolute;
+        top: 0;
+        right: 0;
+        font-size: 2.8vw;
+    }
+    .footer_nav {
+        gap: 4vw;
+        padding-top: 0;
+    }
+    .footer_nav a {
+        font-size: 2.8vw;
+    }
+
+    .footer_socials {
+        width: 100%;
+        gap: 4vw;
+        margin: 35% 0 0;
+    }
+    .footer_socials-title {
+        font-size: 3.6vw;
+    }
+    .footer_icons {
+        gap: 7vw;
+    }
+    .footer_icons img {
+        width: 12vw;
+    }
+    .footer_logo img{
+        width: 17vw;
+    }
+    .footer_bottom {
+        margin-top: 6vw;
+    }
+
+    .footer_bottom-center a {
+        font-size: 2vw;
+    }
+    .footer_phone {
+        font-size: 2vw;
+    }
+
+    .page404 p{
+        font-size: 32vw;
+        padding-bottom: 5%;
+        color: #fff;
+        font-family: 'InterMedium';
+    }
+    .text404{
+        color: #fff;
+        font-size: 6.5vw;
+        padding: 0 0 10%;
+    }
+    .desktop{
+        display: none;
+    }
+    .tablet{
+        display: none;
+    }
+    .phone{
+        display: flex;
+    }
+    
+    .popup {
+        width: 92vw;
+        height: 66vw;
+    }
+    .popup-content{
+        display: flex;
+        flex-direction: column;
+        gap: 2.5vw;
+        padding: 8% 0 0 20%;
+    }
+    .popup-title{
+        font-size: 5.8vw;
+    }
+    .popup-input {
+        font-size: 2.6vw;
+        padding: 0 2vw;
+        height: 7.5vw;
+    }
+    .input-full {
+        width: 75%;
+    }
+    .input-small{
+        width: 100%;
+    }
+
+    .popup-row {
+        display: flex;
+        gap: 2vw;
+    }
+
+    .popup-field {
+        width: 25%;
+        gap: 1.5vw;
+    }
+
+    .popup-label {
+        font-size: 2.2vw;
+    }
+    .popup-button p{
+        padding: 2.5vw 0;
+        font-size: 3.5vw;
+        width: 32vw;
+    }
+}
+
